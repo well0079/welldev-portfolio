@@ -1,0 +1,1 @@
+export const techStack = ["React","TypeScript","Next.js","Tailwind CSS","Node.js","Three.js","Framer Motion","PostgreSQL"];

@@ -1,0 +1,30 @@
+export const aboutContent = {
+  ariaLabel: "Sobre mim",
+  eyebrow: "Sobre mim",
+  title: { lead: "Construo software", accent: "com intenção." },
+  intro: "Sou desenvolvedor full-stack focado em produtos digitais que unem performance, design e arquitetura.",
+  narrative: "Cada projeto começa pela estrutura: como o sistema escala, como o usuário sente, como o código sobrevive ao tempo. Depois vem a interface — e ela tem que parecer inevitável.",
+  philosophy: "Não construo apenas sites. Construo produtos digitais rápidos, escaláveis e bem projetados.",
+  highlights: ["Qualidade", "Performance", "Escalabilidade"],
+  principles: [
+    { title: "Performance First", desc: "Velocidade é uma feature, não um ajuste.", icon: "gauge" },
+    { title: "Código Limpo", desc: "Legibilidade antes de cleverness.", icon: "sparkles" },
+    { title: "Arquitetura Escalável", desc: "Sistemas que crescem sem dor.", icon: "layers" },
+    { title: "UX Premium", desc: "Detalhes que transmitem confiança.", icon: "wand" },
+    { title: "Responsividade", desc: "Perfeito em qualquer tela.", icon: "smartphone" },
+    { title: "Integrações Inteligentes", desc: "Conectar sem acoplar.", icon: "plug" },
+  ],
+  stackTitle: "Stack principal",
+  stack: ["React","TypeScript","Next.js","Node.js","Tailwind CSS","PostgreSQL","AWS","Framer Motion"],
+  timeline: [
+    { year: "2019", title: "Primeiros commits", desc: "Transformando ideias em interfaces." },
+    { year: "2021", title: "Full-stack", desc: "APIs, bancos e deploy ponta a ponta." },
+    { year: "2023", title: "Produtos em escala", desc: "Arquitetura e performance em produção." },
+    { year: "Hoje", title: "WellDev", desc: "Construindo experiências premium." },
+  ],
+  metrics: [
+    { value: "5+", label: "Anos de experiência" },
+    { value: "40+", label: "Projetos entregues" },
+    { value: "99", label: "Lighthouse médio" },
+  ],
+};
